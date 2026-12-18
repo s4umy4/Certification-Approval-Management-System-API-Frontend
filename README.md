@@ -30,5 +30,5 @@ Import the repo, set Root Directory to the frontend folder, add the env variable
 Then add the Vercel URL to `CORS_ALLOWED_ORIGINS` on the backend and redeploy it.
 
 ## Live links
-- Frontend: _add link_
-- Backend: _add link_
+- Frontend: https://certification-approval-frontend.vercel.app/
+- Backend: https://certification-approval-management-system-7s1z.onrender.com
